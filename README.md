@@ -41,6 +41,7 @@ My master's research explored the role of artificial intelligence in strategic l
 
 ## AI training and technical learning
 
+- **Diploma in Artificial Intelligence — 100 hours, Grade: Excellent**
 - **JAC AI Lab — 186 hours, Grade: Excellent**
 - Applied training and learning in Python, SQLite, FastAPI, Streamlit and Docker.
 - Exploration of large language models, embeddings, retrieval-augmented generation (RAG), and local inference with Ollama.
